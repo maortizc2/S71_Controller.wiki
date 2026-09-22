@@ -101,6 +101,7 @@ El proyecto cumple exitosamente con el reto planteado. Se ha diseñado y despleg
 
 ## 7. Anexos
 <img width="1466" height="1354" alt="image" src="https://github.com/user-attachments/assets/a08756a6-2826-4652-89cd-b7d282a4f8ce" />
+<img width="2196" height="861" alt="image" src="https://github.com/user-attachments/assets/caf029bd-9284-4c03-8031-391edfd0db0d" />
 
 [Locust_2026-09-22-11h23_locustfile.py_http___my-base-app-alb-834997460.us-east-1.elb.amazonaws.com.html](https://github.com/user-attachments/files/32527870/Locust_2026-09-22-11h23_locustfile.py_http___my-base-app-alb-834997460.us-east-1.elb.amazonaws.com.html)
 
